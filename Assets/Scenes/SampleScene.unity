@@ -1088,6 +1088,11 @@ MonoBehaviour:
   gameManager: {fileID: 441902490}
   jumpSound: {fileID: 8300000, guid: 1e5e679dff01c0447b20d50fc532d2e8, type: 3}
   gameOverSound: {fileID: 8300000, guid: 740af48c47cf9564697cfe1f49e22471, type: 3}
+  walkSprite1: {fileID: -7691096663412189274, guid: 1d9ccb07425a6c043a12681f83f30b0f, type: 3}
+  walkSprite2: {fileID: -3576788465335234342, guid: 23a745e57c2daa84aa097a7a04c269d3, type: 3}
+  jumpSprite: {fileID: 5317385868484950614, guid: aa15f31457cb21c4cb813e72878ac4cc, type: 3}
+  hurtSprite: {fileID: 422291870867889888, guid: 70480142f29f66c468b34128c4a98ef3, type: 3}
+  walkAnimSpeed: 0.15
 --- !u!82 &1356843018
 AudioSource:
   m_ObjectHideFlags: 0
