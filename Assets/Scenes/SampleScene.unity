@@ -1352,7 +1352,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f15d506db939c4148a08281a55bfc6af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
-  obstaclePrefab: {fileID: 1530328634051911650, guid: 4c7e9f3e74941e440930a617934f1b59, type: 3}
+  obstaclePrefabs:
+  - {fileID: 1530328634051911650, guid: 4c7e9f3e74941e440930a617934f1b59, type: 3}
+  - {fileID: 1530328634051911650, guid: 728b9d1c7dde7494189bce6e7a0b488a, type: 3}
   minInterval: 1.2
   maxInterval: 2.5
 --- !u!4 &1698613048

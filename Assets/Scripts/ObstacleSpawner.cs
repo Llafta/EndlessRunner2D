@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class ObstacleSpawner : MonoBehaviour
 {
-    public GameObject obstaclePrefab;
+    public GameObject[] obstaclePrefabs;
     public float minInterval = 1.2f;
     public float maxInterval = 2.5f;
     private float timer;
@@ -19,7 +19,9 @@ public class ObstacleSpawner : MonoBehaviour
 
         if (timer >= nextSpawnTime)
         {
-            Instantiate(obstaclePrefab, transform.position, Quaternion.identity);
+            int randomIndex = Random.Range(0, obstaclePrefabs.Length);
+            Instantiate(obstaclePrefabs[randomIndex], transform.position, Quaternion.identity);
+
             timer = 0f;
             nextSpawnTime = Random.Range(minInterval, maxInterval);
         }
